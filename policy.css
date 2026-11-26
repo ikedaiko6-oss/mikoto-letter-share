@@ -1,0 +1,62 @@
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  padding: 22px 8px 8px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.site-footer a,
+.policy-panel a:not(.return-link) {
+  color: #5b477e;
+  text-underline-offset: 3px;
+}
+
+.policy-panel {
+  line-height: 1.85;
+}
+
+.policy-panel h2 {
+  margin-top: 14px;
+  color: var(--indigo);
+  font-size: 20px;
+}
+
+.policy-panel p,
+.policy-list dd {
+  overflow-wrap: anywhere;
+}
+
+.policy-list {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.35fr) 1fr;
+  gap: 8px 14px;
+  margin: 0;
+}
+
+.policy-list dt {
+  font-weight: 700;
+}
+
+.policy-list dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.policy-updated {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 520px) {
+  .policy-list {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .policy-list dd {
+    margin-bottom: 10px;
+  }
+}
