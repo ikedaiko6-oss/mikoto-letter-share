@@ -8,7 +8,10 @@
     <link rel="icon" href="./assets/hanko-yomi.png" type="image/png" />
     <link rel="stylesheet" href="./styles.css?v=20261124-02" />
     <link rel="stylesheet" href="./policy.css?v=20261127-01" />
-  </head>
+  <!-- 表示回数の計測（Google アナリティクス）。URLの ? 以降は送らない -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E8X7NQ54EC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E8X7NQ54EC',{page_location:location.origin+location.pathname,page_referrer:document.referrer.split(/[?#]/)[0]});</script>
+</head>
   <body>
     <div class="shrine-bar" aria-hidden="true"></div>
     <main class="shell">
@@ -31,14 +34,14 @@
         <p>カード情報などの決済情報はStripe Checkoutで入力・処理され、本サービスの画面では取得しません。本サービスのサーバーは、決済セッションの作成時に商品モードをStripeへ送り、完了画面で決済状態を確認します。診断内容そのものは決済APIへ送信しません。</p>
 
         <h2>外部サービス</h2>
-        <p>本サービスの配信・APIにはVercelを、決済にはStripeを利用します。表示フォントの読み込みにはGoogle Fontsを利用します。各サービスに送信される情報は、それぞれの提供事業者のプライバシー方針に従って取り扱われます。</p>
+        <p>本サービスの配信・APIにはVercelを、決済にはStripeを利用します。表示フォントの読み込みにはGoogle Fontsを利用します。ページの表示回数を知るためにGoogle アナリティクスを利用し、Cookieを使います。入力内容や診断内容は送信しません。各サービスに送信される情報は、それぞれの提供事業者のプライバシー方針に従って取り扱われます。</p>
 
         <h2>お問い合わせ・削除</h2>
         <p>端末に保存された診断情報は、ブラウザーの設定から本サイトの保存データを消去してください。お困りの場合や本ポリシーに関するお問い合わせは、<a href="https://lin.ee/VVvaXMs" target="_blank" rel="noopener noreferrer">LINE窓口</a>へご連絡ください。</p>
 
         <h2>変更について</h2>
         <p>サービス内容や利用する外部サービスが変わった場合は、このページを更新します。</p>
-        <p class="policy-updated">制定日：2026年11月24日</p>
+        <p class="policy-updated">制定日：2026年11月24日／改定日：2026年12月31日</p>
         <p><a class="return-link" href="./index.html">今日の御書へ戻る</a></p>
         <p><a href="./sales-info.html">販売情報・利用条件を見る</a></p>
       </section>
